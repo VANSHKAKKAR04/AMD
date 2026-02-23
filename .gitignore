@@ -1,0 +1,17 @@
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node
+node_modules/
+dist/
+
+# Env files
+.env
+
+# OS
+.DS_Store
